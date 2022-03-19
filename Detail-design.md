@@ -6,7 +6,7 @@
 5. print delivery detail (QRCode and address)
 
 # Gold tracking system mobile: GTSMobile
-6ุ. Driver login to GTS using GTS Mobile
+6. Driver login to GTS using GTS Mobile
 7. Driver scan QR to check-in a box
 8. IoT send the location to GTS along the way
 9. Driver scan QR check-out a box
