@@ -1,1 +1,2 @@
-Welcome to the assignment-gold-control-center wiki!
+# Gold control center 
+ระบบสำหรับควบคุมการขนส่งทองคำระหว่าง ศูนย์กลางร้านทองเยาวราช ไปยังร้านทองสาขาต่างๆ ทั่วประเทศ
