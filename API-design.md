@@ -51,7 +51,7 @@
 
 > POST /rgts-service/v1/transfer/<qrcode>/confirm
 
-13. Display dashboard
+# Display dashboard
 > GET /rgts-service/v1/trackings //default 1min
 
 > GET /rgts-service/v1/trackings?routeId=&dateFrom=<yyyyMMddTHH:mm:ss>&dateTo=<yyyyMMddTHH:mm:ss>
