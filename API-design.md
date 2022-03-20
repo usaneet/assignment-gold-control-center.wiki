@@ -59,3 +59,7 @@
 > GET /rgts-service/v1/cashsummary //default 1min
 
 > GET /rgts-service/v1/cashsummary?dateFrom=<yyyyMMddTHH:mm:ss>&dateTo=<yyyyMMddTHH:mm:ss>
+
+# GAE Report
+Set scheduler, call to an api to generate the report and upload file
+> GET /rgts-service/v1/cashreport?range=daily
