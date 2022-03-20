@@ -28,23 +28,23 @@
 
 ## Gold tracking system IoT
 9. IoT send the location to GTS along the way
-POST /rgts-service/v1/trackings [device_id, location]
+> POST /rgts-service/v1/trackings [device_id, location]
 
 # Gold Seller system: GSeller
 10. GSeller staff login to GSeller system
-POST /gseller-auth/v1/login
-DELETE /gseller-auth/v1/logout
+> POST /gseller-auth/v1/login
+> DELETE /gseller-auth/v1/logout
 
 11. GSeller staff scan QR to check-in a box
-POST /gseller-service/v1/transfer/<qrcode>/checkin
-POST /rgts-service/v1/transfer/<qrcode>/receive
+> POST /gseller-service/v1/transfer/<qrcode>/checkin
+> POST /rgts-service/v1/transfer/<qrcode>/receive
 
 12. GSeller staff submit a detail to GSeller system
-POST /gseller-service/v1/transfer/<qrcode>/confirm
-POST /rgts-service/v1/transfer/<qrcode>/confirm
+> POST /gseller-service/v1/transfer/<qrcode>/confirm
+> POST /rgts-service/v1/transfer/<qrcode>/confirm
 
 13. Display dashboard
-GET /rgts-service/v1/trackings //default 1min
-GET /rgts-service/v1/trackings?routeId=&dateFrom=<yyyyMMddTHH:mm:ss>&dateTo=<yyyyMMddTHH:mm:ss>
-GET /rgts-service/v1/cashsummary //default 1min
-GET /rgts-service/v1/cashsummary?dateFrom=<yyyyMMddTHH:mm:ss>&dateTo=<yyyyMMddTHH:mm:ss>
+> GET /rgts-service/v1/trackings //default 1min
+> GET /rgts-service/v1/trackings?routeId=&dateFrom=<yyyyMMddTHH:mm:ss>&dateTo=<yyyyMMddTHH:mm:ss>
+> GET /rgts-service/v1/cashsummary //default 1min
+> GET /rgts-service/v1/cashsummary?dateFrom=<yyyyMMddTHH:mm:ss>&dateTo=<yyyyMMddTHH:mm:ss>
