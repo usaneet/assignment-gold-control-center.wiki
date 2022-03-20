@@ -11,7 +11,9 @@
 
 4. GC staff submit to a box, the transaction was issued in GSeller
 > POST /rgts-service/v1/transfer/<id>/checkout [box_id]
+
 > GET /rgts-service/v1/transfer/<id>/print
+
 > POST /gseller-service/v1/transfer (status = issue)
 
 ## Gold tracking system mobile: GTSMobile
