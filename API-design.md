@@ -1,13 +1,13 @@
 # Realtime Gold Tracking System: RGTS
 1. GC staff login to GTS
-POST /rgts-auth/v1/login
-DELETE /rgts-auth/v1/logout
+> POST /rgts-auth/v1/login
+> DELETE /rgts-auth/v1/logout
 
 2. GC staff create a transaction
-POST /rgts-service/v1/transfer
+> POST /rgts-service/v1/transfer
 
 3. GC staff update a transaction (if any)
-PUT /rgts-service/v1/transfer/<id>
+> PUT /rgts-service/v1/transfer/<id>
 
 4. GC staff submit to a box, the transaction was issued in GSeller
 PATCH /rgts-service/v1/transfer/<id> [box_id]
